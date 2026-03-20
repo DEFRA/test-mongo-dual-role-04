@@ -65,7 +65,7 @@ services:
   #   networks:
   #     - cdp-tenant
 
-  cdp-node-backend-template:
+  test-mongo-dual-role-04:
     build:
       context: .
       target: development
